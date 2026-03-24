@@ -9,7 +9,7 @@ We achieved a final accuracy of **88.88%** using a lightweight yet powerful comb
 - **Universal Sentence Encoder (USE)** → deep semantic text embeddings  
 - **ExtraTrees Classifier** → robust, fast, high-performing traditional ML  
 - **60:40 Train-Test Split**  
-- **Detailed visual evaluations (Confusion Matrix, ROC Curve)**  
+- **Detailed visual evaluations (Confusion Matrix, ROC Curve)** *
 
 This system demonstrates that *classic ML + modern embeddings* can outperform many transformer-free baselines, making it ideal for academic, research, and real-world applications.
 
